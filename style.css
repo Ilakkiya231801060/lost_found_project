@@ -1,0 +1,275 @@
+body{
+font-family:'Montserrat', sans-serif;
+margin:0;
+padding:0;
+background:#780f92 !important;
+
+}
+.title{
+font-family: 'Montserrat', sans-serif;
+font-size:42px;
+font-weight:700;
+color:#e0e0e4;
+}
+.navbar{
+background: linear-gradient(90deg,#780f92);
+padding:15px;
+
+}
+.login-card{
+
+width:350px;
+
+background:rgba(197, 19, 197, 0.8);
+
+backdrop-filter:blur(10px);
+
+border-radius:15px;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+
+.card{
+
+border:none;
+
+border-radius:15px;
+
+background:rgb(225, 221, 225);
+
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+
+transition:0.3s;
+
+}
+.row .card{
+height:120px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.btn-primary{
+
+background:linear-gradient(45deg,#a6ef78,#71ee90);
+
+border:none;
+
+padding:10px;
+
+border-radius:10px;
+
+}
+
+.btn-primary:hover{
+
+opacity:0.9;
+
+}
+.btn-outline-dark{
+background:white !important;
+color:#780f92 !important;
+border:2px solid white !important;
+border-radius:8px;
+padding:8px 18px;
+font-weight:500;
+transition:0.3s;
+}
+
+.btn-outline-dark:hover{
+background:#e675f0 !important;
+color:white !important;
+border:2px solid #e694ee !important;
+transform:translateY(-2px);
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+}
+.status{
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+color:white;
+}
+
+input, textarea{
+
+border-radius:10px;
+
+padding:10px;
+
+border:1px solid #ddd;
+
+
+}
+.custom-btn{
+background:white;
+color:#780f92;
+border:2px solid white;
+border-radius:8px;
+padding:8px 18px;
+font-weight:500;
+text-decoration:none;
+display:inline-block;
+margin-right:10px;
+transition:0.3s;
+}
+
+.custom-btn:hover{
+background:#e675f0;
+color:white;
+border:2px solid #e675f0;
+transform:translateY(-2px);
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+}
+/* Card hover effect for dashboard cards */
+.dashboard-card:hover{
+transform:translateY(-8px);
+box-shadow:0 18px 35px rgba(0,0,0,0.2);
+cursor:pointer;
+background:#e675f0;
+}
+.lost-card{
+background:white;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+padding:20px;
+}
+
+.lost-card img{
+height:120px;
+object-fit:contain;
+}
+/* DASHBOARD CARD FIX */
+.dashboard-card{
+height:120px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+transition:0.3s;
+}
+
+/* Hover effect */
+.dashboard-card:hover{
+transform:translateY(-8px);
+box-shadow:0 18px 35px rgba(0,0,0,0.2);
+cursor:pointer;
+background:#e675f0;
+color:white;
+}
+
+/* Make dashboard buttons center */
+.mt-5{
+text-align:center;
+}
+
+/* Equal spacing */
+.row{
+margin-top:10px;
+}
+.container h3{
+color:white;
+}
+
+.pending{background:#f59e0b;}
+.match{background:#10b981;}
+.returned{background:#3b82f6;}
+.closed{background:#374151;}
+.archived{background:#8b5cf6;}
+
+.admin-bg{
+background:#780f92;
+height:100vh;
+}
+
+.admin-row{
+height:100vh;
+}
+
+.admin-full-image{
+width:100%;
+height:100vh;
+object-fit:cover;
+}
+
+.admin-right{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+/* LOST REPORTS BUTTON - RED */
+.lost-btn{
+background:#ef4444 !important;
+color:white !important;
+border:none !important;
+padding:10px 20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.lost-btn:hover{
+background:white !important;
+color:#ef4444 !important;
+border:2px solid #ef4444 !important;
+}
+
+/* FOUND REPORTS BUTTON - GREEN */
+.found-btn{
+background:#22c55e !important;
+color:white !important;
+border:none !important;
+padding:10px 20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.found-btn:hover{
+background:white !important;
+color:#22c55e !important;
+border:2px solid #22c55e !important;
+}
+
+/* LOST REPORT CARD */
+
+.lost-card{
+background:white;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+overflow:hidden;
+text-align:center;
+}
+
+/* REPORT IMAGE */
+
+.report-img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+/* RETURN BUTTON */
+
+.report-img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px 10px 0 0;
+}
+
+.return-btn{
+background:#3b82f6 !important;
+color:white !important;
+border:none;
+border-radius:8px;
+padding:8px 18px;
+margin-top:10px;
+display:inline-block;
+}
+
+.return-btn:hover{
+background:#2563eb;
+}
